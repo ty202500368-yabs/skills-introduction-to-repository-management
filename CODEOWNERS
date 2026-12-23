@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @ty202500368-yabs
+/src/backend/database.py      @ty202500368-yabs
+/src/backend/routers/auth.py  @ty202500368-yabs
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @ty202500368-yabs
